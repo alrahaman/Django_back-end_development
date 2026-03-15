@@ -1,0 +1,17 @@
+# (done) Look Around Our Project
+
+#  (done)Look Inside HTML-CSS Template 
+
+# (done) Create a New Django Project
+# (done) Create a New Django App
+# (done) Create a New Django Views & Urls 
+
+#(done) Add Static Files to Django Project
+# (done)Create Template File Folders 
+
+#(done)  Complete Master Layout or Base Template
+
+#(done) Convert HTML-CSS Component to Django
+
+# (done) Add Complete to Template Pages 
+# (done) Final Run & Check Our Project
